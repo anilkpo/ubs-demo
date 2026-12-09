@@ -71,6 +71,8 @@ delete from customer; deletes all customers
 delete from customers where id=<value>
 
 -----
+git config --global user.email ponnamanilkumar9@gmail.com
+git config --global user.name anilkpo 
 
 git clone <endpoint>
 
