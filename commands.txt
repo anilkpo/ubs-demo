@@ -1,0 +1,106 @@
+cd change directory 
+cd <dir name> cd anil
+mkdir <dir name> mkdir madhu  create a 
+directory
+mkdir -p <dir name> to create parents
+if missing 
+vi editor 
+   3 modes 
+    1. command mode 
+      yy --copy a line 
+      p - paste it 
+      x - delete a single character 
+      dd - delete entire line 
+      d3d -to delete 3 lines in a row 
+      u - undo the changes
+     ctrl+r -- > redo the changes 
+     Esc --> move from one to 
+            another mode 
+    2. last line mode
+       : --> to go to last line 
+       :1 --> take you first line
+               of the file
+       :$ --> last line
+       :/<word> --> search
+                    the word
+        :w --> save the file
+        :q --> to quit
+        :wq! --> save and quit 
+    3. insert mode
+        i --> you write data to files 
+ls list out the files 
+ls -ltra it will give info about files 
+and directories 
+yum install <package name> install the 
+pacakges 
+in rpm based system
+yum install mysql-server 
+apt-get install <pacakge name>install
+the pacakges in debian based systems 
+
+systemctl status <service name>
+to verify status of the service 
+systemctl stop <service name>
+to stop the service 
+systemctl start <service name>
+to start the service 
+
+systemctl restart <service name>
+to restart the service 
+
+
+---
+
+mysql: 
+
+show databases; --> lists all the databases 
+use <name of the databse>; to change the database 
+show tables; --> list the table information
+create table customers(id int, name varchar(100), age int);   --> create the table
+insert into customers (id,name,age) values (1,'anil',29);
+insert into customers (id,name,age) values (1,'anil',29),(2,'sunil',39);
+select * from customers;
+select id,name from customers;
+select id,name from customers where age=<value>;
+
+update customers set name=<value> --> DANGEROUS 
+  updates all customer details
+update customers set name=<value> where id=<id value> 
+ update a particular customer details
+delete from customer; deletes all customers
+delete from customers where id=<value>
+
+-----
+git config --global user.email ponnamanilkumar9@gmail.com
+git config --global user.name anilkpo 
+
+git clone <endpoint>
+
+example: git clone git@github.com:anilkpo/ubs-demo.git 
+
+git status --> to verify the file status 
+git addd . --> to stage them
+git commit -m <custom message> 
+        this will track the files permenantly 
+
+pit push origin HEAD --> uploads the code to git server
+
+
+
+Branches --> master --> actual working copy of app
+ 
+       1 feature branch 
+       2. develope branch
+       3.issue/bugfix branch 
+       4. release branch 
+
+
+develope --> feature --> master --> release --> release note
+
+
+git branch <name of the branch >
+git branch -a list out all the branches
+git switch <name of the branch> 
+   to take you the new branch 
+
+
