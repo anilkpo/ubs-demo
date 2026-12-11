@@ -1,0 +1,52 @@
+we have to install docker 
+
+we can run 
+
+docker --verion   to know if docker is installed or not
+
+
+docker images --> it will list of images available in the vm
+
+docker run -d -p 8080:80  <image name>
+example: docker run -d -p 8080:80  nignx 
+  
+===
+if you want to verify 
+docker ps --> to know if any services are running 
+docker ps -a --> lists all the saervices exited and running 
+                 services
+to stop  the services  
+docker stop <service id> 
+example : docker stop 8321
+
+to start  the services  
+docker start <service id> 
+example : docker start 8321
+
+to restart  the services  
+docker restart <service id> 
+example : docker restart 8321
+
+to pause  the services  
+docker pause <service id> 
+example : docker pause 8321
+
+to unpause  the services  
+docker UNpause <service id> 
+example : docker unpause 8321
+
+
+remove a service
+docker rm <container/service id>
+example: docker rm 8321
+
+to remove the images 
+docker rmi <image id >
+example: docker rmi 3344
+
+
+
+
+
+
+
